@@ -6,6 +6,258 @@
       "codec": "h264",
       "width": 1080,
       "height": 1920,
+      "duration": 16.0,
+      "bytes": 17432060,
+      "fps": 30.0,
+      "id": "skiresortsimulator-race-tv-course-cameras",
+      "project": "skiresortsimulator",
+      "title": "Race tv course cameras",
+      "caption": "The course cameras up on their towers pan and zoom with the racer, gate after gate – just like the World Cup on TV. 📺 #skiracing #worldcup",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras-00.jpg"
+        },
+        {
+          "at": 3.96,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras-01.jpg"
+        },
+        {
+          "at": 6.92,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras-02.jpg"
+        },
+        {
+          "at": 9.88,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras-03.jpg"
+        },
+        {
+          "at": 12.84,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras-04.jpg"
+        },
+        {
+          "at": 15.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-tv-course-cameras-05.jpg"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 14.0,
+      "bytes": 16614193,
+      "fps": 30.0,
+      "id": "skiresortsimulator-race-super-g-speed",
+      "project": "skiresortsimulator",
+      "title": "Race super g speed",
+      "caption": "Super-G: long, open turns at over 90 km/h, tucked between the gates. Hold on! 💨 #superg #skiracing",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed-00.jpg"
+        },
+        {
+          "at": 3.56,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed-01.jpg"
+        },
+        {
+          "at": 6.12,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed-02.jpg"
+        },
+        {
+          "at": 8.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed-03.jpg"
+        },
+        {
+          "at": 11.24,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed-04.jpg"
+        },
+        {
+          "at": 13.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-super-g-speed-05.jpg"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 12.0,
+      "bytes": 10763419,
+      "fps": 30.0,
+      "id": "skiresortsimulator-race-start-house-close-up",
+      "project": "skiresortsimulator",
+      "title": "Race start house close up",
+      "caption": "In the start house. Closer… closer: the face, the race suit's seams and zip, the helmet – then three pushes and gone. 👀 #skiracing #gamedev",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up-00.jpg"
+        },
+        {
+          "at": 3.16,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up-01.jpg"
+        },
+        {
+          "at": 5.32,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up-02.jpg"
+        },
+        {
+          "at": 7.48,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up-03.jpg"
+        },
+        {
+          "at": 9.64,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up-04.jpg"
+        },
+        {
+          "at": 11.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-start-house-close-up-05.jpg"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 14.0,
+      "bytes": 16588560,
+      "fps": 30.0,
+      "id": "skiresortsimulator-race-slalom-gates",
+      "project": "skiresortsimulator",
+      "title": "Race slalom gates",
+      "caption": "Slalom: short, quick turns round the red and blue poles, the drone right on the racer's tail. 🔴🔵 #slalom #skiracing",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates-00.jpg"
+        },
+        {
+          "at": 3.56,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates-01.jpg"
+        },
+        {
+          "at": 6.12,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates-02.jpg"
+        },
+        {
+          "at": 8.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates-03.jpg"
+        },
+        {
+          "at": 11.24,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates-04.jpg"
+        },
+        {
+          "at": 13.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-slalom-gates-05.jpg"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 16.0,
+      "bytes": 18787479,
+      "fps": 30.0,
+      "id": "skiresortsimulator-race-giant-slalom-drone",
+      "project": "skiresortsimulator",
+      "title": "Race giant slalom drone",
+      "caption": "Out of the start house and onto the edges: a giant slalom run with the drone right behind. Blue lines, red and blue gates, nets down both sides. 🎿 #skiracing #giantslalom",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone-00.jpg"
+        },
+        {
+          "at": 3.96,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone-01.jpg"
+        },
+        {
+          "at": 6.92,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone-02.jpg"
+        },
+        {
+          "at": 9.88,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone-03.jpg"
+        },
+        {
+          "at": 12.84,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone-04.jpg"
+        },
+        {
+          "at": 15.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-giant-slalom-drone-05.jpg"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 15.0,
+      "bytes": 17678900,
+      "fps": 30.0,
+      "id": "skiresortsimulator-race-carving-slow-motion",
+      "project": "skiresortsimulator",
+      "title": "Race carving slow motion",
+      "caption": "Slow motion: knees and hips into the turn, the skis on edge and the snow flying off them. 🎿❄️ #carving #skiracing",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion-00.jpg"
+        },
+        {
+          "at": 3.76,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion-01.jpg"
+        },
+        {
+          "at": 6.52,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion-02.jpg"
+        },
+        {
+          "at": 9.28,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion-03.jpg"
+        },
+        {
+          "at": 12.04,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion-04.jpg"
+        },
+        {
+          "at": 14.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-01/race-carving-slow-motion-05.jpg"
+        }
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
       "duration": 17.0,
       "bytes": 25450453,
       "fps": 24.0,
