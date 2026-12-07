@@ -6,6 +6,94 @@
       "codec": "h264",
       "width": 1080,
       "height": 1920,
+      "duration": 18.9,
+      "bytes": 9974036,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-summer-nights",
+      "project": "skiresortsimulator",
+      "title": "Ma summer nights",
+      "caption": "Summer nights at the resort: moonlit meadows and the village lights coming on",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights-00.jpg"
+        },
+        {
+          "at": 4.54,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights-01.jpg"
+        },
+        {
+          "at": 8.08,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights-02.jpg"
+        },
+        {
+          "at": 11.62,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights-03.jpg"
+        },
+        {
+          "at": 15.16,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights-04.jpg"
+        },
+        {
+          "at": 18.7,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/branded/ma-summer-nights-05.jpg"
+        }
+      ],
+      "added": "2026-12-07",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-07/ma-summer-nights.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 22.8,
+      "bytes": 11273356,
+      "fps": 30.0,
+      "id": "alpinepawtisserie-pawtisserie-christmas-dog-dinner",
+      "project": "alpinepawtisserie",
+      "title": "Pawtisserie christmas dog dinner",
+      "caption": "A Christmas dinner for dogs, with Le Boomerang in Les Gets",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner-00.jpg"
+        },
+        {
+          "at": 5.32,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner-01.jpg"
+        },
+        {
+          "at": 9.64,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner-02.jpg"
+        },
+        {
+          "at": 13.96,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner-03.jpg"
+        },
+        {
+          "at": 18.28,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner-04.jpg"
+        },
+        {
+          "at": 22.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/branded/pawtisserie-christmas-dog-dinner-05.jpg"
+        }
+      ],
+      "added": "2026-12-07",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/alpinepawtisserie/2026-12-07/pawtisserie-christmas-dog-dinner.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
       "duration": 21.5,
       "bytes": 17352583,
       "fps": 30.0,
