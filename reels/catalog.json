@@ -6,6 +6,138 @@
       "codec": "h264",
       "width": 1080,
       "height": 1920,
+      "duration": 16.5,
+      "bytes": 14299438,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-paragliding",
+      "project": "skiresortsimulator",
+      "title": "Ma paragliding",
+      "caption": "Paragliding: take off above the gondola, ride the thermals, land on the field",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding-00.jpg"
+        },
+        {
+          "at": 4.06,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding-01.jpg"
+        },
+        {
+          "at": 7.12,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding-02.jpg"
+        },
+        {
+          "at": 10.18,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding-03.jpg"
+        },
+        {
+          "at": 13.24,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding-04.jpg"
+        },
+        {
+          "at": 16.3,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-paragliding-05.jpg"
+        }
+      ],
+      "added": "2026-12-09",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/ma-paragliding.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 19.0,
+      "bytes": 15425626,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-freestyle-open",
+      "project": "skiresortsimulator",
+      "title": "Ma freestyle open",
+      "caption": "The Freestyle Open: drop in, the rail, big air off the kicker, in front of the judges",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open-00.jpg"
+        },
+        {
+          "at": 4.56,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open-01.jpg"
+        },
+        {
+          "at": 8.12,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open-02.jpg"
+        },
+        {
+          "at": 11.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open-03.jpg"
+        },
+        {
+          "at": 15.24,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open-04.jpg"
+        },
+        {
+          "at": 18.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/branded/ma-freestyle-open-05.jpg"
+        }
+      ],
+      "added": "2026-12-09",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-09/ma-freestyle-open.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 25.23,
+      "bytes": 7518543,
+      "fps": 30.0,
+      "id": "abandonedskitowns-asr-ssaws-indoor-slope",
+      "project": "abandonedskitowns",
+      "title": "Asr ssaws indoor slope",
+      "caption": "239 lost ski areas on one map, then Japan, then SSAWS, the indoor ski slope that is now an IKEA",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope-00.jpg"
+        },
+        {
+          "at": 5.81,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope-01.jpg"
+        },
+        {
+          "at": 10.61,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope-02.jpg"
+        },
+        {
+          "at": 15.42,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope-03.jpg"
+        },
+        {
+          "at": 20.22,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope-04.jpg"
+        },
+        {
+          "at": 25.03,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/branded/asr-ssaws-indoor-slope-05.jpg"
+        }
+      ],
+      "added": "2026-12-09",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/abandonedskitowns/2026-12-09/asr-ssaws-indoor-slope.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
       "duration": 18.9,
       "bytes": 9974036,
       "fps": 30.0,
