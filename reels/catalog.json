@@ -6,6 +6,358 @@
       "codec": "h264",
       "width": 1080,
       "height": 1920,
+      "duration": 19.2,
+      "bytes": 1538143,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-4-place-search-play",
+      "project": "snowtrails",
+      "title": "Snowtrails 4 place search play",
+      "caption": "tortoiga 🐢 Hungry on the mountain?\nSearch the resort for restaurants, lifts and places, pick one, and it's on your piste map.\nThen ask for a route there.\nFree on Google Play.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #apresski #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play-00.jpg"
+        },
+        {
+          "at": 4.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play-01.jpg"
+        },
+        {
+          "at": 8.2,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play-02.jpg"
+        },
+        {
+          "at": 11.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play-03.jpg"
+        },
+        {
+          "at": 15.4,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play-04.jpg"
+        },
+        {
+          "at": 19.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-play-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-4-place-search-play.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 19.2,
+      "bytes": 1554739,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-4-place-search-appstore-hold",
+      "project": "snowtrails",
+      "title": "Snowtrails 4 place search appstore hold",
+      "caption": "tortoiga 🐢 Hungry on the mountain?\nSearch the resort for restaurants, lifts and places, pick one, and it's on your piste map.\nThen ask for a route there.\nFree on Google Play and the App Store.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #apresski #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold-00.jpg"
+        },
+        {
+          "at": 4.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold-01.jpg"
+        },
+        {
+          "at": 8.2,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold-02.jpg"
+        },
+        {
+          "at": 11.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold-03.jpg"
+        },
+        {
+          "at": 15.4,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold-04.jpg"
+        },
+        {
+          "at": 19.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-4-place-search-appstore-hold-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-4-place-search-appstore-hold.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 24.8,
+      "bytes": 1963043,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-3-friends-meeting-point-play",
+      "project": "snowtrails",
+      "title": "Snowtrails 3 friends meeting point play",
+      "caption": "tortoiga 🐢 Where is everyone?\nFriends who share their position show on your piste map. Pick a meeting point, see who's coming and get a route there.\nFriends and meeting points come with a SnowTrails pass.\nFree on Google Play.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #skifriends #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play-00.jpg"
+        },
+        {
+          "at": 5.72,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play-01.jpg"
+        },
+        {
+          "at": 10.44,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play-02.jpg"
+        },
+        {
+          "at": 15.16,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play-03.jpg"
+        },
+        {
+          "at": 19.88,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play-04.jpg"
+        },
+        {
+          "at": 24.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-play-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-3-friends-meeting-point-play.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 24.8,
+      "bytes": 1978639,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-3-friends-meeting-point-appstore-hold",
+      "project": "snowtrails",
+      "title": "Snowtrails 3 friends meeting point appstore hold",
+      "caption": "tortoiga 🐢 Where is everyone?\nFriends who share their position show on your piste map. Pick a meeting point, see who's coming and get a route there.\nFriends and meeting points come with a SnowTrails pass.\nFree on Google Play and the App Store.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #skifriends #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold-00.jpg"
+        },
+        {
+          "at": 5.72,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold-01.jpg"
+        },
+        {
+          "at": 10.44,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold-02.jpg"
+        },
+        {
+          "at": 15.16,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold-03.jpg"
+        },
+        {
+          "at": 19.88,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold-04.jpg"
+        },
+        {
+          "at": 24.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-3-friends-meeting-point-appstore-hold-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-3-friends-meeting-point-appstore-hold.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 20.8,
+      "bytes": 1681006,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-2-find-a-route-play",
+      "project": "snowtrails",
+      "title": "Snowtrails 2 find a route play",
+      "caption": "tortoiga 🐢 Which way down? Ask the map.\nTap where you start and where you're going. SnowTrails finds a route over pistes and lifts, with a time and every step.\nLunch has never been easier to reach.\nFree on Google Play.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #snow #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play-00.jpg"
+        },
+        {
+          "at": 4.92,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play-01.jpg"
+        },
+        {
+          "at": 8.84,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play-02.jpg"
+        },
+        {
+          "at": 12.76,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play-03.jpg"
+        },
+        {
+          "at": 16.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play-04.jpg"
+        },
+        {
+          "at": 20.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-play-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-2-find-a-route-play.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 20.8,
+      "bytes": 1695555,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-2-find-a-route-appstore-hold",
+      "project": "snowtrails",
+      "title": "Snowtrails 2 find a route appstore hold",
+      "caption": "tortoiga 🐢 Which way down? Ask the map.\nTap where you start and where you're going. SnowTrails finds a route over pistes and lifts, with a time and every step.\nLunch has never been easier to reach.\nFree on Google Play and the App Store.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #snow #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold-00.jpg"
+        },
+        {
+          "at": 4.92,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold-01.jpg"
+        },
+        {
+          "at": 8.84,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold-02.jpg"
+        },
+        {
+          "at": 12.76,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold-03.jpg"
+        },
+        {
+          "at": 16.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold-04.jpg"
+        },
+        {
+          "at": 20.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-2-find-a-route-appstore-hold-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-2-find-a-route-appstore-hold.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 24.0,
+      "bytes": 5484247,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-1-3d-resort-play",
+      "project": "snowtrails",
+      "title": "Snowtrails 1 3d resort play",
+      "caption": "tortoiga 🐢 Your ski resort in 3D.\nPistes and lifts on the real mountain. Turn it, tilt it, switch on the weather and watch day turn to night.\nThe 3D view comes with a SnowTrails pass.\nFree on Google Play.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #3Dmap #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play-00.jpg"
+        },
+        {
+          "at": 5.56,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play-01.jpg"
+        },
+        {
+          "at": 10.12,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play-02.jpg"
+        },
+        {
+          "at": 14.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play-03.jpg"
+        },
+        {
+          "at": 19.24,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play-04.jpg"
+        },
+        {
+          "at": 23.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-play-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-1-3d-resort-play.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 24.0,
+      "bytes": 5494858,
+      "fps": 30.0,
+      "id": "snowtrails-snowtrails-1-3d-resort-appstore-hold",
+      "project": "snowtrails",
+      "title": "Snowtrails 1 3d resort appstore hold",
+      "caption": "tortoiga 🐢 Your ski resort in 3D.\nPistes and lifts on the real mountain. Turn it, tilt it, switch on the weather and watch day turn to night.\nThe 3D view comes with a SnowTrails pass.\nFree on Google Play and the App Store.\n\n #SnowTrails #skiing #snowboarding #pistemap #skiresort #skitrip #3Dmap #tortoiga",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold-00.jpg"
+        },
+        {
+          "at": 5.56,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold-01.jpg"
+        },
+        {
+          "at": 10.12,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold-02.jpg"
+        },
+        {
+          "at": 14.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold-03.jpg"
+        },
+        {
+          "at": 19.24,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold-04.jpg"
+        },
+        {
+          "at": 23.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/branded/snowtrails-1-3d-resort-appstore-hold-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/snowtrails/2026-12-17/snowtrails-1-3d-resort-appstore-hold.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
       "duration": 20.5,
       "bytes": 9112852,
       "fps": 30.0,
