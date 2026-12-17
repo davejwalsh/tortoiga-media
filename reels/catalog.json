@@ -6,6 +6,226 @@
       "codec": "h264",
       "width": 1080,
       "height": 1920,
+      "duration": 20.5,
+      "bytes": 9112852,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-snowcat-night-shift",
+      "project": "skiresortsimulator",
+      "title": "Ma snowcat night shift",
+      "caption": "The night shift: lights on, blade into the drift, then the tiller down for fresh corduroy. 🚜 #MountainAdventure #snowcat #grooming",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift-00.jpg"
+        },
+        {
+          "at": 4.86,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift-01.jpg"
+        },
+        {
+          "at": 8.72,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift-02.jpg"
+        },
+        {
+          "at": 12.58,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift-03.jpg"
+        },
+        {
+          "at": 16.44,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift-04.jpg"
+        },
+        {
+          "at": 20.3,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-snowcat-night-shift-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/ma-snowcat-night-shift.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 20.8,
+      "bytes": 13219501,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-santa-sleigh",
+      "project": "skiresortsimulator",
+      "title": "Ma santa sleigh",
+      "caption": "Christmas Eve: fly Santa's sleigh low over your village and the presents tumble down onto the roofs. 🎅 #MountainAdventure #christmas #santa",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh-00.jpg"
+        },
+        {
+          "at": 4.92,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh-01.jpg"
+        },
+        {
+          "at": 8.84,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh-02.jpg"
+        },
+        {
+          "at": 12.76,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh-03.jpg"
+        },
+        {
+          "at": 16.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh-04.jpg"
+        },
+        {
+          "at": 20.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-santa-sleigh-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/ma-santa-sleigh.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 20.5,
+      "bytes": 23757893,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-race-day",
+      "project": "skiresortsimulator",
+      "title": "Ma race day",
+      "caption": "Build the race piste, then race it yourself: slalom, giant slalom and super-G. 🎿 #MountainAdventure #skiracing #slalom",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day-00.jpg"
+        },
+        {
+          "at": 4.86,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day-01.jpg"
+        },
+        {
+          "at": 8.72,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day-02.jpg"
+        },
+        {
+          "at": 12.58,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day-03.jpg"
+        },
+        {
+          "at": 16.44,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day-04.jpg"
+        },
+        {
+          "at": 20.3,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-race-day-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/ma-race-day.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 20.5,
+      "bytes": 9532997,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-christmas-village",
+      "project": "skiresortsimulator",
+      "title": "Ma christmas village",
+      "caption": "Christmas in your ski resort: the tree in the village square, lights along every street and carol singers going from door to door. 🎄 #MountainAdventure #christmas #skiresort",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village-00.jpg"
+        },
+        {
+          "at": 4.86,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village-01.jpg"
+        },
+        {
+          "at": 8.72,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village-02.jpg"
+        },
+        {
+          "at": 12.58,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village-03.jpg"
+        },
+        {
+          "at": 16.44,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village-04.jpg"
+        },
+        {
+          "at": 20.3,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-christmas-village-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/ma-christmas-village.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "duration": 14.0,
+      "bytes": 8671868,
+      "fps": 30.0,
+      "id": "skiresortsimulator-ma-avalanche-dog",
+      "project": "skiresortsimulator",
+      "title": "Ma avalanche dog",
+      "caption": "Your avalanche dog has the scent: run the debris, stop on the spot and dig. 🐕 #MountainAdventure #avalanchedog #mountainrescue",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog-00.jpg"
+        },
+        {
+          "at": 3.56,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog-01.jpg"
+        },
+        {
+          "at": 6.12,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog-02.jpg"
+        },
+        {
+          "at": 8.68,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog-03.jpg"
+        },
+        {
+          "at": 11.24,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog-04.jpg"
+        },
+        {
+          "at": 13.8,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/branded/ma-avalanche-dog-05.jpg"
+        }
+      ],
+      "added": "2026-12-17",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/skiresortsimulator/2026-12-17/ma-avalanche-dog.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
       "duration": 16.5,
       "bytes": 14299438,
       "fps": 30.0,
