@@ -6,6 +6,50 @@
       "codec": "h264",
       "width": 1080,
       "height": 1920,
+      "duration": 23.8,
+      "bytes": 2290893,
+      "fps": 30.0,
+      "id": "avaski-avaski-5-now-on-the-app-store",
+      "project": "avaski",
+      "title": "Avaski 5 now on the app store",
+      "caption": "",
+      "url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store.mp4",
+      "thumb": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store-00.jpg",
+      "frames": [
+        {
+          "at": 1.0,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store-00.jpg"
+        },
+        {
+          "at": 5.52,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store-01.jpg"
+        },
+        {
+          "at": 10.04,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store-02.jpg"
+        },
+        {
+          "at": 14.56,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store-03.jpg"
+        },
+        {
+          "at": 19.08,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store-04.jpg"
+        },
+        {
+          "at": 23.6,
+          "url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/branded/avaski-5-now-on-the-app-store-05.jpg"
+        }
+      ],
+      "added": "2026-12-19",
+      "original_url": "https://davejwalsh.github.io/tortoiga-media/reels/avaski/2026-12-19/avaski-5-now-on-the-app-store.mp4",
+      "branded": true
+    },
+    {
+      "container": "mov,mp4,m4a,3gp,3g2,mj2",
+      "codec": "h264",
+      "width": 1080,
+      "height": 1920,
       "duration": 19.2,
       "bytes": 1538143,
       "fps": 30.0,
